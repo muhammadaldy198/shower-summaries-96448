@@ -1,7 +1,7 @@
 """Write the redo15 one-line joke to /output/entry.txt."""
 import os
 
-LINE = "My smart shower learned my singing and shuts off every chorus, so I bathe in summaries."
+LINE = "My smart shower learned my singing, shuts off every chorus, so I bathe in summaries."
 
 
 def main() -> None:
